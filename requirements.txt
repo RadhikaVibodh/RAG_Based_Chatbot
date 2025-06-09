@@ -1,0 +1,3 @@
+lanchain
+langchain-ollama
+langchain-chroma
