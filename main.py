@@ -28,7 +28,7 @@ def classify_intent(question):
     return "technical"
 
 start_time = time.time()
-print(f"\n✅ Initialization started")
+
 template = """
 You are a helpful assistant and expert in centrifugal pump troubleshooting.
 Reference Details: {details}
@@ -37,7 +37,7 @@ Answer in a friendly, step-by-step manner. If unsure, say you’re still learnin
 """
 prompt = ChatPromptTemplate.from_template(template)
 chain = prompt | model
-
+print(f"\n✅ Initialization started")
 # Prepare log file
 with open(csv_file, mode='a', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
