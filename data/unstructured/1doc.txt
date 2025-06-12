@@ -1,0 +1,41 @@
+Types of centrifugal pumps
+
+1.Based on Flow Direction:
+Type	Description
+Radial Flow	Fluid moves perpendicular to the shaft. Common in high-head applications.
+Axial Flow	Fluid moves parallel to the shaft. Suitable for large volume, low head.
+Mixed Flow	Combines axial and radial movement. Moderate head and flow rate.
+
+2. Based on Number of Impellers:
+Type	Description
+Single-stage Pump	One impeller. Simpler design, for low to moderate head.
+Multi-stage Pump	Two or more impellers. Used for high head applications.
+
+3. Based on Casing Design:
+Type	Description
+Volute Pump	Spiral casing that converts velocity into pressure.
+Diffuser Pump	Uses stationary vanes (diffusers) to reduce velocity and increase pressure smoothly.
+
+ 4. Based on Shaft Orientation:
+Type	Description
+Horizontal Pump	Shaft is horizontal. Easy to install and maintain.
+Vertical Pump	Shaft is vertical. Ideal for deep pits or tanks.
+
+5. Based on Suction Type:
+Type	Description
+End Suction Pump	Suction from one end, discharge from top. Most common design.
+Split Case Pump	Suction and discharge on opposite sides. High flow capacity and easy maintenance.
+
+6. Based on Impeller Design:
+Type	Description
+Open Impeller	Blades attached to a central hub. Suitable for liquids with solids.
+Semi-Open Impeller	Partial shroud. Handles small solids better.
+Closed Impeller	Enclosed by shrouds on both sides. High efficiency, for clean fluids.
+
+7. Based on Application:
+Type	Used For
+Process Pumps	Industry (chemical, oil & gas, pharma)
+Slurry Pumps	Handling abrasive slurries
+Boiler Feed Pumps	High-pressure water feeding into boilers
+Cooling Water Pumps	Power plants, HVAC
+Irrigation Pumps	Agriculture and water supply
